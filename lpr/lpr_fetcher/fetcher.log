@@ -61226,3 +61226,696 @@
 2026-12-23 20:30:05,623 - INFO - Saved 126106 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
 2026-12-23 20:30:05,624 - INFO - Added 20 new records (126106 total)
 2026-12-23 20:30:05,702 - INFO - Done
+2026-12-23 21:00:01,307 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-23 21:00:01,307 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 21:00:01,340 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 21:00:01,344 - INFO - Got 20 vehicles from API
+2026-12-23 21:00:02,679 - INFO - Saved 126116 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-23 21:00:02,679 - INFO - Added 10 new records (126116 total)
+2026-12-23 21:00:02,731 - INFO - Done
+2026-12-23 21:30:02,064 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-23 21:30:02,064 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 21:30:02,101 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 21:30:02,108 - INFO - Got 20 vehicles from API
+2026-12-23 21:30:03,590 - INFO - Saved 126136 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-23 21:30:03,590 - INFO - Added 20 new records (126136 total)
+2026-12-23 21:30:03,655 - INFO - Done
+2026-12-23 22:00:01,075 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-23 22:00:01,075 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 22:00:01,111 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 22:00:01,116 - INFO - Got 20 vehicles from API
+2026-12-23 22:00:02,518 - INFO - Saved 126153 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-23 22:00:02,518 - INFO - Added 17 new records (126153 total)
+2026-12-23 22:00:02,573 - INFO - Done
+2026-12-23 22:30:01,171 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-23 22:30:01,171 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 22:30:01,204 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 22:30:01,208 - INFO - Got 20 vehicles from API
+2026-12-23 22:30:02,082 - INFO - Saved 126156 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-23 22:30:02,082 - INFO - Added 3 new records (126156 total)
+2026-12-23 22:30:02,141 - INFO - Done
+2026-12-23 23:00:01,653 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-23 23:00:01,653 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 23:00:01,687 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 23:00:01,691 - INFO - Got 20 vehicles from API
+2026-12-23 23:00:02,870 - INFO - Saved 126172 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-23 23:00:02,871 - INFO - Added 16 new records (126172 total)
+2026-12-23 23:00:02,937 - INFO - Done
+2026-12-23 23:30:01,002 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-23 23:30:01,002 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 23:30:01,093 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-23 23:30:01,098 - INFO - Got 20 vehicles from API
+2026-12-23 23:30:01,958 - INFO - Saved 126185 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-23 23:30:01,958 - INFO - Added 13 new records (126185 total)
+2026-12-23 23:30:02,015 - INFO - Done
+2026-12-24 00:00:03,080 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 00:00:03,080 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 00:00:03,120 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 00:00:03,127 - INFO - Got 20 vehicles from API
+2026-12-24 00:00:04,683 - INFO - Saved 126194 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 00:00:04,683 - INFO - Added 9 new records (126194 total)
+2026-12-24 00:00:04,750 - INFO - Done
+2026-12-24 00:30:01,894 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 00:30:01,894 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 00:30:01,930 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 00:30:01,937 - INFO - Got 20 vehicles from API
+2026-12-24 00:30:03,598 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 00:30:03,599 - INFO - Added 17 new records (126211 total)
+2026-12-24 00:30:03,665 - INFO - Done
+2026-12-24 01:00:01,455 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 01:00:01,455 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 01:00:01,497 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 01:00:01,504 - INFO - Got 20 vehicles from API
+2026-12-24 01:00:03,040 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 01:00:03,040 - INFO - Added 0 new records (126211 total)
+2026-12-24 01:00:03,108 - INFO - Done
+2026-12-24 01:30:01,558 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 01:30:01,558 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 01:30:01,594 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 01:30:01,599 - INFO - Got 20 vehicles from API
+2026-12-24 01:30:03,212 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 01:30:03,212 - INFO - Added 0 new records (126211 total)
+2026-12-24 01:30:03,277 - INFO - Done
+2026-12-24 02:00:01,292 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 02:00:01,292 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 02:00:01,333 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 02:00:01,344 - INFO - Got 20 vehicles from API
+2026-12-24 02:00:02,842 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 02:00:02,843 - INFO - Added 0 new records (126211 total)
+2026-12-24 02:00:02,912 - INFO - Done
+2026-12-24 02:30:01,697 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 02:30:01,697 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 02:30:01,736 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 02:30:01,741 - INFO - Got 20 vehicles from API
+2026-12-24 02:30:02,731 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 02:30:02,732 - INFO - Added 0 new records (126211 total)
+2026-12-24 02:30:02,795 - INFO - Done
+2026-12-24 03:00:01,769 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 03:00:01,770 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 03:00:01,824 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 03:00:01,830 - INFO - Got 20 vehicles from API
+2026-12-24 03:00:02,814 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 03:00:02,814 - INFO - Added 0 new records (126211 total)
+2026-12-24 03:00:02,877 - INFO - Done
+2026-12-24 03:30:01,946 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 03:30:01,946 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 03:30:01,985 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 03:30:01,992 - INFO - Got 20 vehicles from API
+2026-12-24 03:30:03,127 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 03:30:03,128 - INFO - Added 0 new records (126211 total)
+2026-12-24 03:30:03,197 - INFO - Done
+2026-12-24 04:01:06,811 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 04:01:06,812 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 04:01:06,911 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 04:01:06,916 - INFO - Got 20 vehicles from API
+2026-12-24 04:01:08,035 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 04:01:08,036 - INFO - Added 0 new records (126211 total)
+2026-12-24 04:01:08,109 - INFO - Done
+2026-12-24 04:30:01,632 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 04:30:01,632 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 04:30:01,666 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 04:30:01,671 - INFO - Got 20 vehicles from API
+2026-12-24 04:30:02,741 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 04:30:02,741 - INFO - Added 0 new records (126211 total)
+2026-12-24 04:30:02,805 - INFO - Done
+2026-12-24 05:00:02,076 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 05:00:02,076 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 05:00:02,116 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 05:00:02,123 - INFO - Got 20 vehicles from API
+2026-12-24 05:00:03,191 - INFO - Saved 126211 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 05:00:03,192 - INFO - Added 0 new records (126211 total)
+2026-12-24 05:00:03,257 - INFO - Done
+2026-12-24 05:30:01,840 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 05:30:01,840 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 05:30:01,876 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 05:30:01,883 - INFO - Got 20 vehicles from API
+2026-12-24 05:30:02,920 - INFO - Saved 126212 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 05:30:02,920 - INFO - Added 1 new records (126212 total)
+2026-12-24 05:30:02,983 - INFO - Done
+2026-12-24 06:00:02,158 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 06:00:02,158 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 06:00:02,260 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 06:00:02,267 - INFO - Got 20 vehicles from API
+2026-12-24 06:00:03,328 - INFO - Saved 126219 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 06:00:03,329 - INFO - Added 7 new records (126219 total)
+2026-12-24 06:00:03,392 - INFO - Done
+2026-12-24 06:30:01,681 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 06:30:01,681 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 06:30:01,787 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 06:30:01,793 - INFO - Got 20 vehicles from API
+2026-12-24 06:30:02,781 - INFO - Saved 126221 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 06:30:02,782 - INFO - Added 2 new records (126221 total)
+2026-12-24 06:30:02,839 - INFO - Done
+2026-12-24 07:00:01,280 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 07:00:01,280 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 07:00:01,387 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 07:00:01,393 - INFO - Got 20 vehicles from API
+2026-12-24 07:00:02,374 - INFO - Saved 126231 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 07:00:02,374 - INFO - Added 10 new records (126231 total)
+2026-12-24 07:00:02,438 - INFO - Done
+2026-12-24 07:30:01,503 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 07:30:01,503 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 07:30:01,610 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 07:30:01,615 - INFO - Got 20 vehicles from API
+2026-12-24 07:30:02,628 - INFO - Saved 126249 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 07:30:02,628 - INFO - Added 18 new records (126249 total)
+2026-12-24 07:30:02,694 - INFO - Done
+2026-12-24 08:00:01,349 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 08:00:01,349 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 08:00:01,457 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 08:00:01,467 - INFO - Got 20 vehicles from API
+2026-12-24 08:00:02,606 - INFO - Saved 126269 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 08:00:02,606 - INFO - Added 20 new records (126269 total)
+2026-12-24 08:00:02,673 - INFO - Done
+2026-12-24 08:30:01,601 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 08:30:01,601 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 08:30:01,699 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 08:30:01,708 - INFO - Got 20 vehicles from API
+2026-12-24 08:30:02,496 - INFO - Saved 126289 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 08:30:02,496 - INFO - Added 20 new records (126289 total)
+2026-12-24 08:30:02,563 - INFO - Done
+2026-12-24 09:00:01,892 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 09:00:01,892 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 09:00:02,001 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 09:00:02,009 - INFO - Got 20 vehicles from API
+2026-12-24 09:00:03,253 - INFO - Saved 126304 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 09:00:03,253 - INFO - Added 15 new records (126304 total)
+2026-12-24 09:00:03,319 - INFO - Done
+2026-12-24 09:30:01,739 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 09:30:01,739 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 09:30:01,781 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 09:30:01,787 - INFO - Got 20 vehicles from API
+2026-12-24 09:30:02,791 - INFO - Saved 126324 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 09:30:02,791 - INFO - Added 20 new records (126324 total)
+2026-12-24 09:30:02,861 - INFO - Done
+2026-12-24 10:00:08,591 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 10:00:08,591 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 10:00:08,693 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 10:00:08,700 - INFO - Got 20 vehicles from API
+2026-12-24 10:00:10,535 - INFO - Saved 126343 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 10:00:10,535 - INFO - Added 19 new records (126343 total)
+2026-12-24 10:00:10,600 - INFO - Done
+2026-12-24 10:30:01,457 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 10:30:01,458 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 10:30:01,559 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 10:30:01,566 - INFO - Got 20 vehicles from API
+2026-12-24 10:30:02,811 - INFO - Saved 126360 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 10:30:02,811 - INFO - Added 17 new records (126360 total)
+2026-12-24 10:30:02,881 - INFO - Done
+2026-12-24 11:00:02,032 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 11:00:02,032 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 11:00:02,146 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 11:00:02,152 - INFO - Got 20 vehicles from API
+2026-12-24 11:00:03,604 - INFO - Saved 126380 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 11:00:03,604 - INFO - Added 20 new records (126380 total)
+2026-12-24 11:00:03,672 - INFO - Done
+2026-12-24 11:30:02,122 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 11:30:02,122 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 11:30:02,170 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 11:30:02,176 - INFO - Got 20 vehicles from API
+2026-12-24 11:30:03,431 - INFO - Saved 126397 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 11:30:03,432 - INFO - Added 17 new records (126397 total)
+2026-12-24 11:30:03,503 - INFO - Done
+2026-12-24 12:00:00,435 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 12:00:00,435 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 12:00:00,482 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 12:00:00,486 - INFO - Got 20 vehicles from API
+2026-12-24 12:00:02,001 - INFO - Saved 126405 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 12:00:02,001 - INFO - Added 8 new records (126405 total)
+2026-12-24 12:00:02,082 - INFO - Done
+2026-12-24 12:30:01,631 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 12:30:01,631 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 12:30:01,734 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 12:30:01,741 - INFO - Got 20 vehicles from API
+2026-12-24 12:30:03,210 - INFO - Saved 126425 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 12:30:03,210 - INFO - Added 20 new records (126425 total)
+2026-12-24 12:30:03,283 - INFO - Done
+2026-12-24 13:00:01,235 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 13:00:01,235 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 13:00:01,331 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 13:00:01,337 - INFO - Got 20 vehicles from API
+2026-12-24 13:00:02,357 - INFO - Saved 126445 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 13:00:02,357 - INFO - Added 20 new records (126445 total)
+2026-12-24 13:00:02,435 - INFO - Done
+2026-12-24 13:30:02,147 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 13:30:02,147 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 13:30:02,180 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 13:30:02,185 - INFO - Got 20 vehicles from API
+2026-12-24 13:30:03,670 - INFO - Saved 126465 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 13:30:03,670 - INFO - Added 20 new records (126465 total)
+2026-12-24 13:30:03,743 - INFO - Done
+2026-12-24 14:00:02,196 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 14:00:02,196 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 14:00:02,230 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 14:00:02,235 - INFO - Got 20 vehicles from API
+2026-12-24 14:00:03,866 - INFO - Saved 126485 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 14:00:03,866 - INFO - Added 20 new records (126485 total)
+2026-12-24 14:00:03,934 - INFO - Done
+2026-12-24 14:30:02,116 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 14:30:02,117 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 14:30:02,157 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 14:30:02,164 - INFO - Got 20 vehicles from API
+2026-12-24 14:30:03,592 - INFO - Saved 126505 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 14:30:03,592 - INFO - Added 20 new records (126505 total)
+2026-12-24 14:30:03,666 - INFO - Done
+2026-12-24 15:00:01,706 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 15:00:01,706 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 15:00:01,814 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 15:00:01,821 - INFO - Got 20 vehicles from API
+2026-12-24 15:00:03,533 - INFO - Saved 126518 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 15:00:03,533 - INFO - Added 13 new records (126518 total)
+2026-12-24 15:00:03,611 - INFO - Done
+2026-12-24 15:30:01,833 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 15:30:01,833 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 15:30:01,934 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 15:30:01,941 - INFO - Got 20 vehicles from API
+2026-12-24 15:30:03,119 - INFO - Saved 126538 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 15:30:03,119 - INFO - Added 20 new records (126538 total)
+2026-12-24 15:30:03,200 - INFO - Done
+2026-12-24 16:00:01,934 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 16:00:01,934 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 16:00:01,976 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 16:00:01,981 - INFO - Got 20 vehicles from API
+2026-12-24 16:00:03,003 - INFO - Saved 126558 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 16:00:03,004 - INFO - Added 20 new records (126558 total)
+2026-12-24 16:00:03,080 - INFO - Done
+2026-12-24 16:30:01,891 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 16:30:01,892 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 16:30:02,011 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 16:30:02,018 - INFO - Got 20 vehicles from API
+2026-12-24 16:30:03,541 - INFO - Saved 126578 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 16:30:03,541 - INFO - Added 20 new records (126578 total)
+2026-12-24 16:30:03,617 - INFO - Done
+2026-12-24 17:00:01,317 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 17:00:01,317 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 17:00:01,421 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 17:00:01,429 - INFO - Got 20 vehicles from API
+2026-12-24 17:00:02,503 - INFO - Saved 126598 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 17:00:02,503 - INFO - Added 20 new records (126598 total)
+2026-12-24 17:00:02,574 - INFO - Done
+2026-12-24 17:30:02,120 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 17:30:02,120 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 17:30:02,234 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 17:30:02,241 - INFO - Got 20 vehicles from API
+2026-12-24 17:30:03,315 - INFO - Saved 126618 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 17:30:03,315 - INFO - Added 20 new records (126618 total)
+2026-12-24 17:30:03,384 - INFO - Done
+2026-12-24 18:00:01,775 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 18:00:01,775 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 18:00:01,878 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 18:00:01,884 - INFO - Got 20 vehicles from API
+2026-12-24 18:00:02,893 - INFO - Saved 126628 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 18:00:02,893 - INFO - Added 10 new records (126628 total)
+2026-12-24 18:00:02,959 - INFO - Done
+2026-12-24 18:30:01,945 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 18:30:01,945 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 18:30:01,984 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 18:30:01,988 - INFO - Got 20 vehicles from API
+2026-12-24 18:30:03,227 - INFO - Saved 126648 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 18:30:03,228 - INFO - Added 20 new records (126648 total)
+2026-12-24 18:30:03,291 - INFO - Done
+2026-12-24 19:00:01,867 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 19:00:01,867 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 19:00:01,984 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 19:00:01,991 - INFO - Got 20 vehicles from API
+2026-12-24 19:00:02,987 - INFO - Saved 126668 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 19:00:02,988 - INFO - Added 20 new records (126668 total)
+2026-12-24 19:00:03,058 - INFO - Done
+2026-12-24 19:30:01,728 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 19:30:01,728 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 19:30:01,828 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 19:30:01,835 - INFO - Got 20 vehicles from API
+2026-12-24 19:30:03,071 - INFO - Saved 126688 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 19:30:03,071 - INFO - Added 20 new records (126688 total)
+2026-12-24 19:30:03,134 - INFO - Done
+2026-12-24 20:00:01,547 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 20:00:01,547 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 20:00:01,647 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 20:00:01,654 - INFO - Got 20 vehicles from API
+2026-12-24 20:00:02,644 - INFO - Saved 126708 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 20:00:02,644 - INFO - Added 20 new records (126708 total)
+2026-12-24 20:00:02,711 - INFO - Done
+2026-12-24 20:30:01,927 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 20:30:01,927 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 20:30:01,962 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 20:30:01,966 - INFO - Got 20 vehicles from API
+2026-12-24 20:30:03,115 - INFO - Saved 126725 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 20:30:03,116 - INFO - Added 17 new records (126725 total)
+2026-12-24 20:30:03,189 - INFO - Done
+2026-12-24 21:00:00,874 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 21:00:00,874 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 21:00:00,921 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 21:00:00,928 - INFO - Got 20 vehicles from API
+2026-12-24 21:00:02,296 - INFO - Saved 126740 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 21:00:02,296 - INFO - Added 15 new records (126740 total)
+2026-12-24 21:00:02,368 - INFO - Done
+2026-12-24 21:30:01,331 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 21:30:01,331 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 21:30:01,434 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 21:30:01,439 - INFO - Got 20 vehicles from API
+2026-12-24 21:30:02,751 - INFO - Saved 126760 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 21:30:02,751 - INFO - Added 20 new records (126760 total)
+2026-12-24 21:30:02,814 - INFO - Done
+2026-12-24 22:00:01,419 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 22:00:01,419 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 22:00:01,527 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 22:00:01,531 - INFO - Got 20 vehicles from API
+2026-12-24 22:00:02,597 - INFO - Saved 126780 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 22:00:02,598 - INFO - Added 20 new records (126780 total)
+2026-12-24 22:00:02,666 - INFO - Done
+2026-12-24 22:30:01,474 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 22:30:01,474 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 22:30:01,508 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 22:30:01,512 - INFO - Got 20 vehicles from API
+2026-12-24 22:30:01,470 - INFO - Saved 126800 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 22:30:01,470 - INFO - Added 20 new records (126800 total)
+2026-12-24 22:30:01,537 - INFO - Done
+2026-12-24 23:00:01,892 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 23:00:01,892 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 23:00:01,936 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 23:00:01,940 - INFO - Got 20 vehicles from API
+2026-12-24 23:00:03,139 - INFO - Saved 126803 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 23:00:03,140 - INFO - Added 3 new records (126803 total)
+2026-12-24 23:00:03,248 - INFO - Done
+2026-12-24 23:30:02,172 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-24 23:30:02,172 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 23:30:02,225 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-24 23:30:02,232 - INFO - Got 20 vehicles from API
+2026-12-24 23:30:03,382 - INFO - Saved 126812 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-24 23:30:03,382 - INFO - Added 9 new records (126812 total)
+2026-12-24 23:30:03,449 - INFO - Done
+2026-12-25 00:00:02,155 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 00:00:02,155 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 00:00:02,269 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 00:00:02,276 - INFO - Got 20 vehicles from API
+2026-12-25 00:00:03,749 - INFO - Saved 126818 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 00:00:03,750 - INFO - Added 6 new records (126818 total)
+2026-12-25 00:00:03,818 - INFO - Done
+2026-12-25 00:30:01,211 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 00:30:01,211 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 00:30:01,248 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 00:30:01,252 - INFO - Got 20 vehicles from API
+2026-12-25 00:30:02,741 - INFO - Saved 126838 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 00:30:02,741 - INFO - Added 20 new records (126838 total)
+2026-12-25 00:30:02,051 - INFO - Done
+2026-12-25 01:00:01,181 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 01:00:01,181 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 01:00:01,285 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 01:00:01,293 - INFO - Got 20 vehicles from API
+2026-12-25 01:00:02,310 - INFO - Saved 126841 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 01:00:02,310 - INFO - Added 3 new records (126841 total)
+2026-12-25 01:00:02,378 - INFO - Done
+2026-12-25 01:30:01,338 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 01:30:01,338 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 01:30:01,432 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 01:30:01,445 - INFO - Got 20 vehicles from API
+2026-12-25 01:30:02,519 - INFO - Saved 126861 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 01:30:02,519 - INFO - Added 20 new records (126861 total)
+2026-12-25 01:30:02,584 - INFO - Done
+2026-12-25 02:00:00,972 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 02:00:00,973 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 02:00:01,065 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 02:00:01,070 - INFO - Got 20 vehicles from API
+2026-12-25 02:00:02,357 - INFO - Saved 126866 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 02:00:02,358 - INFO - Added 5 new records (126866 total)
+2026-12-25 02:00:02,426 - INFO - Done
+2026-12-25 02:30:01,881 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 02:30:01,881 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 02:30:01,982 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 02:30:01,988 - INFO - Got 20 vehicles from API
+2026-12-25 02:30:03,334 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 02:30:03,334 - INFO - Added 2 new records (126868 total)
+2026-12-25 02:30:03,398 - INFO - Done
+2026-12-25 03:00:01,639 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 03:00:01,640 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 03:00:00,973 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 03:00:00,979 - INFO - Got 20 vehicles from API
+2026-12-25 03:00:02,086 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 03:00:02,087 - INFO - Added 0 new records (126868 total)
+2026-12-25 03:00:02,150 - INFO - Done
+2026-12-25 03:30:01,398 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 03:30:01,398 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 03:30:01,436 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 03:30:01,440 - INFO - Got 20 vehicles from API
+2026-12-25 03:30:02,431 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 03:30:02,431 - INFO - Added 0 new records (126868 total)
+2026-12-25 03:30:02,495 - INFO - Done
+2026-12-25 04:00:01,988 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 04:00:01,988 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 04:00:02,095 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 04:00:02,102 - INFO - Got 20 vehicles from API
+2026-12-25 04:00:03,107 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 04:00:03,107 - INFO - Added 0 new records (126868 total)
+2026-12-25 04:00:03,179 - INFO - Done
+2026-12-25 04:30:01,750 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 04:30:01,750 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 04:30:01,787 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 04:30:01,793 - INFO - Got 20 vehicles from API
+2026-12-25 04:30:01,740 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 04:30:01,740 - INFO - Added 0 new records (126868 total)
+2026-12-25 04:30:01,799 - INFO - Done
+2026-12-25 05:00:02,150 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 05:00:02,151 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 05:00:02,276 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 05:00:02,282 - INFO - Got 20 vehicles from API
+2026-12-25 05:00:03,276 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 05:00:03,276 - INFO - Added 0 new records (126868 total)
+2026-12-25 05:00:03,336 - INFO - Done
+2026-12-25 05:30:01,872 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 05:30:01,872 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 05:30:01,977 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 05:30:01,984 - INFO - Got 20 vehicles from API
+2026-12-25 05:30:02,986 - INFO - Saved 126868 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 05:30:02,986 - INFO - Added 0 new records (126868 total)
+2026-12-25 05:30:03,053 - INFO - Done
+2026-12-25 06:00:01,419 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 06:00:01,419 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 06:00:01,530 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 06:00:01,537 - INFO - Got 20 vehicles from API
+2026-12-25 06:00:02,726 - INFO - Saved 126869 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 06:00:02,727 - INFO - Added 1 new records (126869 total)
+2026-12-25 06:00:02,796 - INFO - Done
+2026-12-25 06:30:02,145 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 06:30:02,145 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 06:30:02,253 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 06:30:02,259 - INFO - Got 20 vehicles from API
+2026-12-25 06:30:03,273 - INFO - Saved 126875 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 06:30:03,273 - INFO - Added 6 new records (126875 total)
+2026-12-25 06:30:03,340 - INFO - Done
+2026-12-25 07:00:01,493 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 07:00:01,494 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 07:00:01,599 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 07:00:01,607 - INFO - Got 20 vehicles from API
+2026-12-25 07:00:02,609 - INFO - Saved 126880 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 07:00:02,609 - INFO - Added 5 new records (126880 total)
+2026-12-25 07:00:02,675 - INFO - Done
+2026-12-25 07:30:01,572 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 07:30:01,572 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 07:30:01,675 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 07:30:01,680 - INFO - Got 20 vehicles from API
+2026-12-25 07:30:02,646 - INFO - Saved 126885 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 07:30:02,646 - INFO - Added 5 new records (126885 total)
+2026-12-25 07:30:02,715 - INFO - Done
+2026-12-25 08:00:01,301 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 08:00:01,301 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 08:00:01,407 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 08:00:01,414 - INFO - Got 20 vehicles from API
+2026-12-25 08:00:03,013 - INFO - Saved 126905 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 08:00:03,013 - INFO - Added 20 new records (126905 total)
+2026-12-25 08:00:03,086 - INFO - Done
+2026-12-25 08:30:01,160 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 08:30:01,161 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 08:30:01,254 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 08:30:01,258 - INFO - Got 20 vehicles from API
+2026-12-25 08:30:02,565 - INFO - Saved 126925 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 08:30:02,566 - INFO - Added 20 new records (126925 total)
+2026-12-25 08:30:02,629 - INFO - Done
+2026-12-25 09:00:04,558 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 09:00:04,558 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 09:00:04,652 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 09:00:04,656 - INFO - Got 20 vehicles from API
+2026-12-25 09:00:06,233 - INFO - Saved 126945 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 09:00:06,234 - INFO - Added 20 new records (126945 total)
+2026-12-25 09:00:06,299 - INFO - Done
+2026-12-25 09:30:01,685 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 09:30:01,686 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 09:30:01,719 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 09:30:01,723 - INFO - Got 20 vehicles from API
+2026-12-25 09:30:02,993 - INFO - Saved 126960 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 09:30:02,993 - INFO - Added 15 new records (126960 total)
+2026-12-25 09:30:03,057 - INFO - Done
+2026-12-25 10:00:01,927 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 10:00:01,927 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 10:00:02,038 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 10:00:02,044 - INFO - Got 20 vehicles from API
+2026-12-25 10:00:03,672 - INFO - Saved 126980 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 10:00:03,672 - INFO - Added 20 new records (126980 total)
+2026-12-25 10:00:03,735 - INFO - Done
+2026-12-25 10:30:01,655 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 10:30:01,656 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 10:30:01,758 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 10:30:01,765 - INFO - Got 20 vehicles from API
+2026-12-25 10:30:03,187 - INFO - Saved 126997 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 10:30:03,187 - INFO - Added 17 new records (126997 total)
+2026-12-25 10:30:03,249 - INFO - Done
+2026-12-25 11:00:00,219 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 11:00:00,219 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 11:00:00,262 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 11:00:00,269 - INFO - Got 20 vehicles from API
+2026-12-25 11:00:02,272 - INFO - Saved 127017 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 11:00:02,272 - INFO - Added 20 new records (127017 total)
+2026-12-25 11:00:02,333 - INFO - Done
+2026-12-25 11:30:02,035 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 11:30:02,035 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 11:30:02,075 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 11:30:02,082 - INFO - Got 20 vehicles from API
+2026-12-25 11:30:03,689 - INFO - Saved 127037 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 11:30:03,690 - INFO - Added 20 new records (127037 total)
+2026-12-25 11:30:03,755 - INFO - Done
+2026-12-25 12:00:01,943 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 12:00:01,943 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 12:00:01,982 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 12:00:01,991 - INFO - Got 20 vehicles from API
+2026-12-25 12:00:03,617 - INFO - Saved 127057 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 12:00:03,618 - INFO - Added 20 new records (127057 total)
+2026-12-25 12:00:03,685 - INFO - Done
+2026-12-25 12:30:01,698 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 12:30:01,698 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 12:30:01,739 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 12:30:01,746 - INFO - Got 20 vehicles from API
+2026-12-25 12:30:03,431 - INFO - Saved 127077 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 12:30:03,431 - INFO - Added 20 new records (127077 total)
+2026-12-25 12:30:03,495 - INFO - Done
+2026-12-25 13:00:01,549 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 13:00:01,550 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 13:00:01,645 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 13:00:01,649 - INFO - Got 20 vehicles from API
+2026-12-25 13:00:03,271 - INFO - Saved 127097 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 13:00:03,271 - INFO - Added 20 new records (127097 total)
+2026-12-25 13:00:03,332 - INFO - Done
+2026-12-25 13:30:01,935 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 13:30:01,935 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 13:30:02,040 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 13:30:02,048 - INFO - Got 20 vehicles from API
+2026-12-25 13:30:03,705 - INFO - Saved 127117 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 13:30:03,705 - INFO - Added 20 new records (127117 total)
+2026-12-25 13:30:03,770 - INFO - Done
+2026-12-25 14:00:01,918 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 14:00:01,919 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 14:00:02,024 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 14:00:02,033 - INFO - Got 20 vehicles from API
+2026-12-25 14:00:03,636 - INFO - Saved 127137 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 14:00:03,636 - INFO - Added 20 new records (127137 total)
+2026-12-25 14:00:03,700 - INFO - Done
+2026-12-25 14:30:01,501 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 14:30:01,501 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 14:30:01,609 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 14:30:01,617 - INFO - Got 20 vehicles from API
+2026-12-25 14:30:02,745 - INFO - Saved 127152 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 14:30:02,745 - INFO - Added 15 new records (127152 total)
+2026-12-25 14:30:02,812 - INFO - Done
+2026-12-25 15:00:01,277 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 15:00:01,277 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 15:00:01,381 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 15:00:01,388 - INFO - Got 20 vehicles from API
+2026-12-25 15:00:02,544 - INFO - Saved 127172 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 15:00:02,544 - INFO - Added 20 new records (127172 total)
+2026-12-25 15:00:02,610 - INFO - Done
+2026-12-25 15:30:01,796 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 15:30:01,797 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 15:30:01,902 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 15:30:01,908 - INFO - Got 20 vehicles from API
+2026-12-25 15:30:03,622 - INFO - Saved 127187 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 15:30:03,622 - INFO - Added 15 new records (127187 total)
+2026-12-25 15:30:03,692 - INFO - Done
+2026-12-25 16:00:01,643 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 16:00:01,643 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 16:00:01,683 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 16:00:01,691 - INFO - Got 20 vehicles from API
+2026-12-25 16:00:03,085 - INFO - Saved 127205 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 16:00:03,085 - INFO - Added 18 new records (127205 total)
+2026-12-25 16:00:03,153 - INFO - Done
+2026-12-25 16:30:01,603 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 16:30:01,603 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 16:30:01,703 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 16:30:01,708 - INFO - Got 20 vehicles from API
+2026-12-25 16:30:02,938 - INFO - Saved 127219 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 16:30:02,938 - INFO - Added 14 new records (127219 total)
+2026-12-25 16:30:03,009 - INFO - Done
+2026-12-25 17:00:00,316 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 17:00:00,316 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 17:00:00,417 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 17:00:00,424 - INFO - Got 20 vehicles from API
+2026-12-25 17:00:01,616 - INFO - Saved 127236 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 17:00:01,617 - INFO - Added 17 new records (127236 total)
+2026-12-25 17:00:01,690 - INFO - Done
+2026-12-25 17:30:02,110 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 17:30:02,111 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 17:30:02,144 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 17:30:02,148 - INFO - Got 20 vehicles from API
+2026-12-25 17:30:03,132 - INFO - Saved 127252 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 17:30:03,132 - INFO - Added 16 new records (127252 total)
+2026-12-25 17:30:03,199 - INFO - Done
+2026-12-25 18:00:01,708 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 18:00:01,708 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 18:00:01,900 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 18:00:01,905 - INFO - Got 20 vehicles from API
+2026-12-25 18:00:02,870 - INFO - Saved 127272 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 18:00:02,870 - INFO - Added 20 new records (127272 total)
+2026-12-25 18:00:02,937 - INFO - Done
+2026-12-25 18:30:01,954 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 18:30:01,954 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 18:30:02,046 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 18:30:02,050 - INFO - Got 20 vehicles from API
+2026-12-25 18:30:03,263 - INFO - Saved 127282 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 18:30:03,263 - INFO - Added 10 new records (127282 total)
+2026-12-25 18:30:03,324 - INFO - Done
+2026-12-25 19:00:01,999 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 19:00:01,999 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 19:00:02,106 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 19:00:02,112 - INFO - Got 20 vehicles from API
+2026-12-25 19:00:03,362 - INFO - Saved 127302 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 19:00:03,362 - INFO - Added 20 new records (127302 total)
+2026-12-25 19:00:03,430 - INFO - Done
+2026-12-25 19:30:01,795 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 19:30:01,795 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 19:30:01,907 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 19:30:01,914 - INFO - Got 20 vehicles from API
+2026-12-25 19:30:02,943 - INFO - Saved 127317 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 19:30:02,943 - INFO - Added 15 new records (127317 total)
+2026-12-25 19:30:03,012 - INFO - Done
+2026-12-25 20:00:01,482 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 20:00:01,482 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 20:00:01,516 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 20:00:01,521 - INFO - Got 20 vehicles from API
+2026-12-25 20:00:02,541 - INFO - Saved 127327 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 20:00:02,542 - INFO - Added 10 new records (127327 total)
+2026-12-25 20:00:02,737 - INFO - Done
+2026-12-25 20:30:01,372 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 20:30:01,372 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 20:30:01,487 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 20:30:01,494 - INFO - Got 20 vehicles from API
+2026-12-25 20:30:02,738 - INFO - Saved 127347 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 20:30:02,738 - INFO - Added 20 new records (127347 total)
+2026-12-25 20:30:02,804 - INFO - Done
+2026-12-25 21:00:01,116 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 21:00:01,117 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 21:00:01,220 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 21:00:01,224 - INFO - Got 20 vehicles from API
+2026-12-25 21:00:02,626 - INFO - Saved 127367 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 21:00:02,626 - INFO - Added 20 new records (127367 total)
+2026-12-25 21:00:02,689 - INFO - Done
+2026-12-25 21:30:01,756 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 21:30:01,756 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 21:30:01,867 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 21:30:01,874 - INFO - Got 20 vehicles from API
+2026-12-25 21:30:03,205 - INFO - Saved 127383 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 21:30:03,205 - INFO - Added 16 new records (127383 total)
+2026-12-25 21:30:03,274 - INFO - Done
+2026-12-25 22:00:00,169 - INFO - Fetching vehicles from http://shomron13.ddns.net:8215
+2026-12-25 22:00:00,169 - INFO - Trying endpoint: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 22:00:00,201 - INFO - Endpoint works: http://shomron13.ddns.net:8215/ISAPI/Traffic/channels/1/vehicleDetect/plates
+2026-12-25 22:00:00,205 - INFO - Got 20 vehicles from API
+2026-12-25 22:00:01,930 - INFO - Saved 127400 total records to /home/baum/src/n8nfiles/lpr/vehicles.json
+2026-12-25 22:00:01,930 - INFO - Added 17 new records (127400 total)
+2026-12-25 22:00:01,997 - INFO - Done
